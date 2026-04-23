@@ -3,3 +3,60 @@ official_ad/
 _embeddings_cache.json
 _post_embeddings.npz
 nike_branded.txt
+Meta_Ad_Library_local/bright_data_json_downloaded
+Meta_Ad_Library_local/downloaded_content_CLIP
+Meta_Ad_Library_local/downloaded_content_CLIP_zip
+Meta_Ad_Library_local/social_blade_json
+
+# --- Advisor-sharing cleanup: keep remote minimal ---
+
+# Root-level Instagram scrapers (kept local only)
+instagram_comment_scraper.ipynb
+instagram_multi_user_scraper.ipynb
+instagram_perception_map.ipynb
+
+# trajectory_analysis: only 11_movement_and_success_gradient.ipynb + trajectory_helpers.py go to remote
+Meta_Ad_Library_local/scripts/trajectory_analysis/01_brand_vs_influencer_stability.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/01B_distribution_deep_dive.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/02_career_phase_analysis.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/02C_career_phase_definitions.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/03_one_brand_multiple_influencers.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/03B_classification_defense.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/04_2d_trajectory_visualization.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/04B_causal_sponsorship_analysis.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/05_summary_findings.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/06_sponsored_vs_organic_drift.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/07_style_evolution_networkx.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/07_text_evolution_networkx.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/08_style_on_follower_likes.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/08C_cohort_distance_models.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/09_starting_position_vs_trajectory.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/10_style_gravity.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/10_style_gravity.backup.ipynb
+Meta_Ad_Library_local/scripts/trajectory_analysis/_add_diagnostic_cells.py
+Meta_Ad_Library_local/scripts/trajectory_analysis/_add_temporal_cells.py
+Meta_Ad_Library_local/scripts/trajectory_analysis/*.html
+Meta_Ad_Library_local/scripts/trajectory_analysis/*.pdf
+Meta_Ad_Library_local/scripts/trajectory_analysis/*.png
+Meta_Ad_Library_local/scripts/trajectory_analysis/__pycache__/
+Meta_Ad_Library_local/scripts/trajectory_analysis/.claude/
+
+# scripts: only generate_clip_embeddings.ipynb goes to remote
+Meta_Ad_Library_local/scripts/analysis_helpers.py
+Meta_Ad_Library_local/scripts/analyze_paid_partnership_CLEAN.ipynb
+Meta_Ad_Library_local/scripts/analyze_paid_partnership_impact.ipynb
+Meta_Ad_Library_local/scripts/analyze_post_dates.ipynb
+Meta_Ad_Library_local/scripts/download_instagram_content.ipynb
+Meta_Ad_Library_local/scripts/generate_text_embeddings.ipynb
+Meta_Ad_Library_local/scripts/simplified_meta_ad_analysis.ipynb
+Meta_Ad_Library_local/scripts/snapshot.json
+
+# Extra data dirs (large / private / derived)
+Meta_Ad_Library_local/raw_data/
+Meta_Ad_Library_local/meta_formatted/
+Meta_Ad_Library_local/text_embeddings/
+Meta_Ad_Library_local/downloaded_content_zip/
+Meta_Ad_Library_local/failed_thumbnail.csv
+perception_map_output/
+.claude/
+__pycache__/
